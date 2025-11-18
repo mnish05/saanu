@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Happy Birthday, Miss Sayna 💖</title>
+  <meta name="description" content="From classmates to best friends to lovers — a birthday website for Sayna.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='50' x='6' font-size='48'%3E%F0%9F%90%BC%3C/text%3E%3C/svg%3E">
+  <link rel="preload" as="image" href="assets/imgs/photo1.jpg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="spark"></div>
+  <canvas id="confetti" class="confetti"></canvas>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <div style="display:flex;align-items:center;gap:10px;">
+        <div class="badge"><span>✨</span> Sayna.day</div>
+      </div>
+      <div style="display:flex;align-items:center;gap:10px;">
+        <button id="music-toggle" class="btn"><span class="panda">🐼</span><span id="music-label">Play music</span></button>
+        <button id="open-letter" class="btn primary">Open Letter</button>
+        <button id="open-special" class="btn primary">Special Message</button>
+        <button id="open-gifts" class="btn">Gifts 🎁</button>
+
+
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-wrap">
+        <div>
+          <div class="badge">12th ➜ Bestfriends ➜ 2024 Lovers</div>
+          <h1>Happy Birthday, Miss Sayna 💖</h1>
+          <p class="subtitle"><em>From classmates… to best friends… to lovers.</em></p>
+          <p class="subtitle"><em>From 12th standard benches… to forever.</em></p>
+          <p class="subline">Rasmalai • Gulab Jamun • Dhania • Pudina 🌿🍮</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;">
+            <button class="btn primary" id="confetti-btn">Celebrate 🎉</button>
+            <a class="btn" href="#gallery">Our Gallery</a>
+            <a class="btn" href="#surprise">Your Surprise</a>
+          </div>
+        </div>
+        <div style="position:relative">
+          <div class="phone" style="position:relative;">
+            <img src="assets/imgs/photo1.jpg" alt="Sayna smile" style="width:100%;height:100%;object-fit:cover;">
+            <div class="cap"><span class="small">@sayna • ♥️</span><span class="small">reel‑style</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));">
+        <div class="card">
+          <h2>12th Class • Classmates</h2>
+          <p>Tab hum bas classmates the. Koi idea nahi tha ki future itna khoobsurat hoga.</p>
+        </div>
+        <div class="card">
+          <h2>After School • Bestfriends</h2>
+          <p>School khatam hua, par baat‑cheet nahi. Dosti badhti gayi, dil paas aata gaya.</p>
+        </div>
+        <div class="card">
+          <h2>2024 • Love Begins</h2>
+          <p>Wahi pal jab samjha: mujhe sirf saath nahi, zindagi tumhare saath hi chahiye.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <h2>Our Moments</h2>
+      <div class="grid gallery">
+                <div class="tile"><img src="assets/imgs/photo1.jpg" alt="moment 1"></div>
+        <div class="tile"><img src="assets/imgs/photo2.jpg" alt="moment 2"></div>
+        <div class="tile"><img src="assets/imgs/photo3.jpg" alt="moment 3"></div>
+        <div class="tile"><img src="assets/imgs/photo4.jpg" alt="moment 4"></div>
+      </div>
+    </section>
+
+    <section id="reasons" class="section">
+      <h2>Mini Reasons I Love You 💌</h2>
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));">
+        <div class="card">• Teri muskaan meri therapy hai</div>
+        <div class="card">• Teri aankhon ka noor dil ko chain deta hai</div>
+        <div class="card">• Tu gussa bhi karti hai to aur pyaari lagti hai</div>
+        <div class="card">• Tu mentally hamesha mere saath hoti hai</div>
+        <div class="card">• Tu meri bestfriend bhi, meri partner bhi 💙</div>
+      </div>
+    </section>
+
+    <section id="surprise" class="section">
+      <div class="card" style="text-align:center">
+        <h2>Your Birthday Surprise 🎁</h2>
+        <p class="subline">A slow, romantic slideshow with your photos. Enjoy the music and hearts ✨</p>
+        <div class="slideshow">
+          <img id="slideA" class="slide-img show" src="assets/imgs/photo1.jpg" alt="slideshow A">
+          <img id="slideB" class="slide-img" src="assets/imgs/photo2.jpg" alt="slideshow B">
+          <div id="hearts" class="hearts"></div>
+        </div>
+        <p class="subline">“Happy Birthday, my dear cutest prettiest romantic nervous chirkut gf 💖”</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Made with ❤️ for Sayna • Forever yours, Your 🐼 Panda • 2025
+  </footer>
+
+  <audio id="bg-audio" loop>
+    <!-- Place your song as /music.mp3 next to index.html or update the src below -->
+    <source src="music.mp3" type="audio/mpeg">
+      <source src="music.wav" type="audio/wav">
+  </audio>
+
+  <div id="letter-modal" class="modal">
+    <div class="overlay"></div>
+    <div class="panel">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px">
+        <h3 style="margin:0">A Letter to Sayna <span class="panda">🐼</span></h3>
+        <button id="close-letter" class="btn">Close</button>
+      </div>
+      <div class="code">Hey, Miss Sayna ❤️<br><br>Hmm… mai kaise kahun, kaise bataun – shayad shabdon me sab kuchh nahi aata.<br>Par tu mere liye bahut zyada matter karti hai. Teri smile, tera pyaara sa chehra,<br>mere liye medicine jaisa hai. Jaise‑jaise hamara rishta bana, hamara bond aur strong<br>hota gaya, mujhe samajh aaya ki kitne kam log itne khushnaseeb hote hain jinko<br>tu jaisa partner milta hai – jo unke liye kuchh bhi kar jaaye, jo dil khol kar saath ho.<br><br>Chahe hum physical saath na bhi ho, tu hamesha mere saath rehti hai — mere dimaag,<br>mere dil, har dhadkan me. Tu mera sachcha pyaar hai. Jo‑jo cheezein maine apne partner<br>me maangi thi, wo sab tujh me hai – balki usse bhi zyada. Tera pyaara sa chehra dekhte<br>jaane ka mann karta hai, itni sundar hai tu ki agar zindagi bhar ek hi cheez dekhni ho,<br>to mai tujhe dekhna pasand karunga. Teri aankhen itni haseen ki dil bhar hi nahi pata,<br>teri awaaz itni meethi ki baar‑baar sunne ka mann karta hai.<br><br>Main bohot lucky hu ki mujhe tu mili. Main Rab ka shukr guzaar hu ki unhone tujhe meri<br>zindagi me bheja. Main tujhe har season, har baarish, har saal, har mahine, har din,<br>har pal isi tarah pyaar karta rahunga.<br><br>Aur haan—kabhi‑kabhi thoda daant diya karo na… itni mehnat karta hu bas daat khaane ke liye,<br>kyunki phir mujhe tujhe manana ka pyaara sa mauka milta hai.<br><br>Happy Birthday, Sayna.<br>Forever yours,<br>Your 🐼 Panda<br></div>
+    </div>
+  </div>
+
+   <div id="special-modal" class="modal">
+  <div class="overlay"></div>
+  <div class="panel">
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px">
+      <h3 style="margin:0">Special Message 🌸</h3>
+      <button id="close-special" class="btn">Close</button>
+    </div>
+    <div class="code">
+      <p>Miss Sayna 💖</p>
+      <p>Tere bina din adhoore lagte hain,<br>
+      har pal mein tera chehra dikhta hai,<br>
+      tu meri muskaan ka reason hai,<br>
+      aur meri duniya ka sabse pyaara hissa hai 💕</p>
+      <p>Tu meri story ka wo chapter hai,<br>
+      jahan har line ek emotion hai 💞</p>
+       <p>Jiski awaz sunn ke dil ko sukkon mile wo h tu,<br>
+      jisse baat kie bina neend na aae wo h tu,<br>
+      roj subh utthate hi sbse phela khyl ho tum,<br>
+      jisse dil ki saari baate bina kissi drr ke bta sku wo h tu,<br>
+      jiske bina rh sa sku wo ehassh ho tum,<br>
+      is bekkar si duniya ka ek khubusurat sa pal ho tum,<br>
+      sbse anmol daulat ho tum, meri pasandidha aurat ho tum,
+      aur meri duniya ka sabse pyaara hissa ho tum 💕</p>
+    </div>
+  </div>
+</div>
+
+<!-- FULLSCREEN GIFT MODAL -->
+<div id="gifts-modal" class="gift-modal-full">
+  <div class="gift-overlay"></div>
+
+  <!-- Background image (fullscreen, contain) -->
+  <div id="gift-bg-full"></div>
+
+  <!-- Hearts -->
+  <div id="gift-hearts-full"></div>
+
+  <!-- Content -->
+  <div class="gift-content">
+    <div class="gift-header">
+      <h3>10 Gifts for You 🎁</h3>
+      <button id="close-gifts" class="btn">Close</button>
+    </div>
+
+    <div id="gift-lines-full"></div>
+  </div>
+</div>
+
+
+  <script src="app.js" defer></script>
+</body>
+</html>
